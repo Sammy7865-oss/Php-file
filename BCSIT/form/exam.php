@@ -30,7 +30,7 @@
     <br><br>
 
     Gender:
-    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Male" > Male
 
     <input type="radio" name="gender" value="Female"> Female
 
